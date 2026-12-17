@@ -1,0 +1,25 @@
+{
+  "budget": 50000,
+  "requests": [
+    {
+      "item": "Bearing kit 6205",
+      "supplier": "NordParts",
+      "quantity": 40,
+      "unitPrice": 85,
+      "referencePrice": 110,
+      "leadDays": 12,
+      "urgency": 4,
+      "category": "Parts"
+    },
+    {
+      "item": "PLC module",
+      "supplier": "VoltEdge",
+      "quantity": 4,
+      "unitPrice": 2850,
+      "referencePrice": 3200,
+      "leadDays": 28,
+      "urgency": 5,
+      "category": "Parts"
+    }
+  ]
+}
